@@ -1,0 +1,7 @@
+venv/
+.DS_Store
+venv/
+.DS_Store
+pubg_train.csv
+pubg_train.csv
+pubg_model.pkl
