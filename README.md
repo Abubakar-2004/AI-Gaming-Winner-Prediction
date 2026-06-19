@@ -94,7 +94,7 @@ Then open your browser at `http://localhost:8501` 🎮
 
 ## 👤 Author
 
-**Abubakar J** — AI Engineer
+**Abubakar J** — AI Engineer / AI Agentic Engineer 
 - GitHub: [@Abubakar-2004](https://github.com/Abubakar-2004)
 - LinkedIn: [linkedin.com/in/abubakar-j](https://linkedin.com/in/abubakar-j)
 - Email: abubakarmca1@gmail.com
