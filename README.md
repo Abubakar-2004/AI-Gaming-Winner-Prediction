@@ -11,7 +11,7 @@
 
 ## 📌 About The Project
 
-Can AI predict your PUBG rank before the match ends? This project uses real PUBG match data and player statistics to train an ML model that predicts your final placement — built with an interactive Streamlit web app so anyone can try it instantly!
+Can AI predict your PUBG rank before the match ends? This project uses real PUBG match data and player statistics to train an ML model that predicts your final placement — built with an interactive Streamlit web app so anyone can try it instantly!!
 
 ---
 
